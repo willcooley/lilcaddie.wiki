@@ -1,4 +1,3 @@
-# Security
 
 A coding agent runs as you, with a shell. The risk lilcaddie is built around
 is not a stranger on the network. It is the agent itself, taking the

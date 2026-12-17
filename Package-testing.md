@@ -1,4 +1,4 @@
-# @lilcaddie/testing (`packages/testing`)
+**Package** `@lilcaddie/testing` · **Folder** `packages/testing`
 
 Mechanical helpers shared by lilcaddie's test suites. **Private, and never
 shipped.** It depends on [[@lilcaddie/shared|Package-shared]] only.

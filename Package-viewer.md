@@ -1,4 +1,4 @@
-# @lilcaddie/viewer (`packages/viewer`)
+**Package** `@lilcaddie/viewer` · **Folder** `packages/viewer`
 
 The live dashboard behind `lilcaddie view`. It is a local web page that
 shows a project's work as it happens:

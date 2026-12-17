@@ -1,4 +1,3 @@
-# lilcaddie
 
 **Leave your coding agents working. Come back to work that passes its checks.**
 

@@ -1,4 +1,4 @@
-# @lilcaddie/core (`packages/core`)
+**Package** `@lilcaddie/core` · **Folder** `packages/core`
 
 The engine: everything lilcaddie does, with no opinion about how it is
 called. The command line, the MCP server and the hook adapters are thin

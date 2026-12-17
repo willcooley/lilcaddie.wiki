@@ -1,4 +1,3 @@
-# Packages
 
 lilcaddie is a pnpm monorepo of two apps and seven packages. Each has a
 README beside its code saying what it holds and how to add to it. Those

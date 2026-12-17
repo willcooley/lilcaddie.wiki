@@ -1,4 +1,3 @@
-# Commands
 
 Every command is in the guide's
 [command reference](https://github.com/willcooley/lilcaddie/blob/develop/docs/GUIDE.md#command-reference).

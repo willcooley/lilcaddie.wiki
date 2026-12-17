@@ -1,4 +1,4 @@
-# @lilcaddie/shared (`packages/shared`)
+**Package** `@lilcaddie/shared` · **Folder** `packages/shared`
 
 The building blocks every other lilcaddie package builds on. It has **no
 runtime dependencies** and imports nothing else from the repository, which

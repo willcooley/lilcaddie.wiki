@@ -1,4 +1,3 @@
-# Flows
 
 A flow is a ready-made way of working. Each one is made of:
 

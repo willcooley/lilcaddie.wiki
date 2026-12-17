@@ -1,4 +1,3 @@
-# Status
 
 lilcaddie is **early**. It is on npm as
 [`lilcaddie`](https://www.npmjs.com/package/lilcaddie) (the command line,

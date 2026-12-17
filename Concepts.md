@@ -1,4 +1,3 @@
-# Concepts
 
 The full version of this page is the guide's
 [How it works](https://github.com/willcooley/lilcaddie/blob/develop/docs/GUIDE.md#how-it-works)

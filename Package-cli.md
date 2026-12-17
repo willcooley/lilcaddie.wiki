@@ -1,4 +1,4 @@
-# lilcaddie (`apps/cli`)
+**Package** `lilcaddie` · **Folder** `apps/cli`
 
 The command line, published on npm as
 [`lilcaddie`](https://www.npmjs.com/package/lilcaddie). It starts and

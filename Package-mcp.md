@@ -1,4 +1,4 @@
-# @lilcaddie/mcp (`apps/mcp`)
+**Package** `@lilcaddie/mcp` · **Folder** `apps/mcp`
 
 lilcaddie's MCP server, published on npm as
 [`@lilcaddie/mcp`](https://www.npmjs.com/package/@lilcaddie/mcp). It is the

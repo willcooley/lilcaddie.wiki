@@ -1,4 +1,3 @@
-# Harnesses
 
 lilcaddie does not run a model. It plugs into the harness you already use,
 in four ways:

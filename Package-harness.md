@@ -1,4 +1,4 @@
-# @lilcaddie/harness (`packages/harness`)
+**Package** `@lilcaddie/harness` · **Folder** `packages/harness`
 
 Translates one hook lifecycle for each agent harness: Claude Code, Codex,
 Gemini CLI, OpenCode and Copilot CLI. It also holds what connects

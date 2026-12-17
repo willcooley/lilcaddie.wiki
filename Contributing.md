@@ -1,4 +1,3 @@
-# Contributing
 
 This applies to people and to agents alike. The binding version is
 [`CONTRIBUTING.md`](https://github.com/willcooley/lilcaddie/blob/develop/CONTRIBUTING.md)

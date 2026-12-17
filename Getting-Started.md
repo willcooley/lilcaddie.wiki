@@ -1,4 +1,3 @@
-# Getting started
 
 The full version of this page is the guide's
 [Setup](https://github.com/willcooley/lilcaddie/blob/develop/docs/GUIDE.md#setup),
